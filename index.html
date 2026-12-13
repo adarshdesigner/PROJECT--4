@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101210">
+  <meta name="description" content="APEX Athletics Performance Club. A fictional gym website designed by Adarsh Kumar Bandhve.">
+  <title>APEX Athletics | Performance Club</title>
+
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="notice">FICTIONAL CLUB &nbsp; / &nbsp; DEMONSTRATION WEBSITE</div>
+
+  <header class="header">
+    <nav class="wrap nav" aria-label="Main navigation">
+      <a class="brand" href="#main" aria-label="APEX Athletics home">
+        <svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true">
+          <path fill="currentColor" d="M1 35 20 3l19 32H28l-8-14-8 14zm16 0 4-7 4 7z"/>
+        </svg>
+        <span>APEX<small>ATHLETICS</small></span>
+      </a>
+      <button id="menuButton" class="menu" type="button" aria-controls="navLinks" aria-expanded="false" hidden>Menu</button>
+      <div class="links" id="navLinks">
+        <a href="#club">The club</a>
+        <a href="#programs">Training</a>
+        <a href="#membership">Membership</a>
+        <a href="#team">Coaches</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <a class="button nav-cta" href="#enquiry">Join club ↗</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker"><span class="dot"></span> Performance club / Vol. 01</p>
+          <h1 id="heroTitle">Earn your<br><em>apex.</em></h1>
+          <p class="intro">Get stronger under the bar. Keep your pace in the last round. Train with a plan that brings you back tomorrow.</p>
+          <a class="button" href="#membership">Find my membership <span>↗</span></a>
+          <p class="micro">Strength · Conditioning · Mobility</p>
+        </div>
+
+        <div class="scene" id="scene">
+          <div class="rig" id="rig">
+            <div class="backplate" aria-hidden="true"></div>
+            <figure class="athlete">
+              <img
+                src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=82"
+                srcset="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=640&q=75 640w, https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=82 1000w"
+                sizes="(max-width: 760px) 90vw, 45vw"
+                width="800" height="900" fetchpriority="high"
+                alt="Athlete lifting a barbell on the training floor">
+              <figcaption>APX FIELD STUDIES / 001</figcaption>
+            </figure>
+            <div class="lens" aria-hidden="true"></div>
+            <div class="glass pass">
+              <span class="kicker">Training division</span>
+              <strong>Strength lab</strong>
+              <span class="barcode" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="club" class="section wrap split">
+      <div>
+        <p class="kicker">01 / The club</p>
+        <h2>A floor with<br>a purpose.</h2>
+        <p class="muted">APEX is a fictional performance club built around three things: room to lift, coaching you can use, and enough recovery to do it all again.</p>
+      </div>
+      <div class="stats" aria-label="Club concept in numbers">
+        <div><b data-count="3">3</b><span>Programs</span></div>
+        <div><b data-count="3">3</b><span>Passes</span></div>
+        <div><b data-count="2">2</b><span>Coaches</span></div>
+      </div>
+    </section>
+
+    <section id="programs" class="band">
+      <div class="section wrap">
+        <p class="kicker">02 / The training floor</p>
+        <h2>Pick a discipline.</h2>
+        <div class="grid">
+          <article class="glass card"><span class="index">S / 01</span><h3>Barbell Lab</h3><p>Learn to squat, press and hinge with control before adding weight to the bar.</p></article>
+          <article class="glass card"><span class="index">C / 02</span><h3>Engine Room</h3><p>Alternate bike intervals and sled work. Find an effort you can hold through the final round.</p></article>
+          <article class="glass card"><span class="index">M / 03</span><h3>Move Well</h3><p>Use floor drills and controlled stretches to build a warm-up around your training day.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="membership" class="section wrap">
+      <p class="kicker">03 / Membership</p>
+      <div class="section-head">
+        <h2>Your floor pass.</h2>
+        <div class="switch" role="group" aria-label="Billing period">
+          <button type="button" data-cycle="monthly" aria-pressed="true">Monthly</button>
+          <button type="button" data-cycle="annual" aria-pressed="false">Annual</button>
+        </div>
+      </div>
+      <p class="muted">Demo pricing in Indian rupees. Annual passes cost the equivalent of 10 monthly payments.</p>
+      <div class="grid plans">
+        <article class="glass card plan" data-plan="Floor" data-price="1499">
+          <span class="index">PASS / 01</span><h3>Floor</h3>
+          <p class="price">₹1,499 <small>/ month</small></p>
+          <ul><li>Open gym access</li><li>Equipment orientation</li><li>Self-led sessions</li></ul>
+          <a class="button secondary choose" href="#enquiry">Choose Floor ↗</a>
+        </article>
+        <article class="glass card plan selected" data-plan="Performance" data-price="2499">
+          <span class="index">PASS / 02</span><h3>Performance</h3>
+          <p class="price">₹2,499 <small>/ month</small></p>
+          <ul><li>Everything in Floor</li><li>Group training sessions</li><li>Monthly program review</li></ul>
+          <a class="button secondary choose" href="#enquiry">Choose Performance ↗</a>
+        </article>
+        <article class="glass card plan" data-plan="Coached" data-price="4499">
+          <span class="index">PASS / 03</span><h3>Coached</h3>
+          <p class="price">₹4,499 <small>/ month</small></p>
+          <ul><li>Everything in Performance</li><li>Four 1:1 sessions per month</li><li>Individual training plan</li></ul>
+          <a class="button secondary choose" href="#enquiry">Choose Coached ↗</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="band" id="team">
+      <div class="section wrap split">
+        <div>
+          <p class="kicker">04 / Coaches</p><h2>Meet your corner.</h2>
+          <p class="muted">Explore the two fictional coaching profiles.</p>
+          <details open><summary>Aanya Rao · Strength</summary><p>Aanya works with new and returning lifters. Her first session starts with a bodyweight squat and an unloaded hinge.</p></details>
+          <details><summary>Kabir Sen · Conditioning</summary><p>Kabir builds interval sessions around repeatable effort. His starting question: can you finish your last round at the pace of your first?</p></details>
+        </div>
+        <figure class="photo">
+          <img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=900&q=78" alt="Coached exercise session on a gym floor">
+          <figcaption>Training study / Coaching in practice</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="facilities" class="section wrap split">
+      <figure class="photo">
+        <img loading="lazy" width="800" height="600" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=78" alt="Strength equipment inside a gym">
+        <figcaption>Facility study / Strength floor</figcaption>
+      </figure>
+      <div>
+        <p class="kicker">05 / Facilities concept</p><h2>Room to move.</h2>
+        <details open><summary>01 · Strength deck</summary><p>Racks, adjustable benches and dumbbells for your main lifts and accessory work.</p></details>
+        <details><summary>02 · Conditioning lane</summary><p>A turf lane for sled pushes and stationary bikes for measured intervals.</p></details>
+        <details><summary>03 · Reset zone</summary><p>Mats, resistance bands and a quiet corner for mobility between sessions.</p></details>
+      </div>
+    </section>
+
+    <section class="band" id="gallery">
+      <div class="section wrap">
+        <p class="kicker">06 / Transformation gallery</p><h2>Progress in practice.</h2>
+        <p class="muted">An illustrative training journey, not a claim of member results.</p>
+        <div class="grid gallery">
+          <figure class="photo"><img loading="lazy" width="500" height="500" src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=600&q=75" alt="Supervised floor exercise"><figcaption>01 / Learn the pattern</figcaption></figure>
+          <figure class="photo"><img loading="lazy" width="500" height="500" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=75" alt="Athlete practising a loaded lift"><figcaption>02 / Build strength</figcaption></figure>
+          <figure class="photo"><img loading="lazy" width="500" height="500" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=600&q=75" alt="Gym equipment arranged for another training session"><figcaption>03 / Return and repeat</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap split">
+      <div><p class="kicker">07 / Testimonials</p><h2>Floor notes.</h2></div>
+      <blockquote>“The best part would be walking onto the floor and knowing exactly what to practise.”<cite>Illustrative member voice · fictional testimonial</cite></blockquote>
+    </section>
+
+    <section id="enquiry" class="band">
+      <div class="section wrap split">
+        <div>
+          <p class="kicker">08 / Membership enquiry</p><h2>Take the<br>first set.</h2>
+          <p class="muted">Choose your pass to open a WhatsApp draft addressed to the designer. Nothing is sent until you press Send in WhatsApp. No payment or booking is taken.</p>
+        </div>
+        <form id="joinForm" class="glass form">
+          <label>First name<input id="visitor" autocomplete="given-name" required maxlength="60" placeholder="Your first name"></label>
+          <label>Membership<select id="passSelect"><option>Floor</option><option selected>Performance</option><option>Coached</option></select></label>
+          <label>Billing<select id="cycleSelect"><option value="monthly">Monthly</option><option value="annual">Annual</option></select></label>
+          <label>Training goal (optional)<textarea id="goal" rows="2" maxlength="240" placeholder="For example: learn barbell basics"></textarea></label>
+          <output id="total" aria-live="polite">Performance · ₹2,499 / month</output>
+          <button id="waButton" class="button" type="submit" disabled>Open WhatsApp draft ↗</button>
+          <noscript><p>JavaScript is off. Use the WhatsApp contact link below to enquire.</p></noscript>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap footer-grid">
+      <div><strong>APEX ATHLETICS</strong><p>Fictional club concept. No physical branch or visiting hours.</p></div>
+      <div><strong>Design & contact</strong><p>Designed by Adarsh Kumar Bandhve.</p><a href="https://wa.me/918640070690">WhatsApp: +91 86400 70690 ↗</a></div>
+      <a href="#main">Back to top ↑</a>
+    </div>
+  </footer>
+</body>
+  </html>
